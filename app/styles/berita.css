@@ -1,0 +1,20 @@
+.berita {
+    min-height: 100vh;
+    margin-top: 10vw;
+}
+
+.berita-buttons {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 2rem;
+}
+
+.berita-content {
+    display: flex;
+    flex-direction: row;
+    text-align: justify;
+    gap: 5rem;
+}
+.berita-item1 .berita-item2 {
+    width: 30vw;
+}

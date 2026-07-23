@@ -1,0 +1,29 @@
+.aboutme {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 8rem 5vw 4rem;
+}
+
+.aboutme-title {
+    margin: 0;
+    max-width: 25vw;
+}
+.aboutme-description {
+    margin-top: 2rem;
+    width: 40vw;
+    text-align: justify;
+}
+.aboutme-image {
+    position: absolute;
+    top: 8rem;
+    right: 2vw;
+    width: 25vw;
+    height: 25vw;
+    object-fit: cover;
+}
+.aboutme-button {
+    margin-top: 2rem;
+    background-color: #222934;
+    color: #fff;
+}

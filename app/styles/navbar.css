@@ -1,0 +1,83 @@
+html, body {
+  min-height: 100%;
+}
+
+.App {
+  min-height: 100vh;
+  background: #090909;
+}
+
+.navsidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 17.5vw;
+  padding: 32px 22px;
+  background: #1C1C1C;
+  color: #f6f7fb;
+  display: flex;
+  flex-direction: column;
+  gap: 5vw;
+  box-shadow: 2px 0 34px rgba(0, 0, 0, 0.45);
+  z-index: 20;
+}
+
+.navtop {
+  display: flex;
+  flex-direction: row;
+  margin-left: 1vw;
+  align-items: center;
+}
+.navlogo {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-right: 1rem;
+  border-radius: 50%;
+}
+.navlabel {
+  font-size: 0.75rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.navcontent {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.navitem {
+  width: 100%;
+}
+
+.navitem a {
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 10px;
+  color: #f6f7fb;
+  transition: background 0.18s ease, transform 0.1s ease;
+  font-size: 1rem;
+}
+.navicon {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 1rem;
+}
+
+.navitem a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(3px);
+}
+
+.navbottom {
+  margin-top: auto;
+  padding-top: 2vw;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.8rem;
+}
